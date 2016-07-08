@@ -51,11 +51,11 @@ The controls are simple, tap to go up slightly and go through the hoops.
 ---
 
 ### MVP Milestones
-[The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+The minimum viable product will be an infinite runner with at least two backgrounds during gameplay. It will have all the screens I talked about previously, but might not be able to compare scores with friends.
 
 #### Week 1
 _planing your game_
-Work on the basics of the game, such as jumping, obstacles, and the spiked wall. End of week product will be a game with poor graphics but is still playable as a basic version of the game (4 days at least probably 1 extra to debug). 
+Work on the basics of the game, such as jumping, obstacles, and the spiked wall. Hopefully I will have a basic version of the game with poor graphics.
 
 #### Week 2
 _finishing a playable build_
